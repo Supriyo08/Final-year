@@ -266,3 +266,4 @@ Base routes (all documented in Swagger at `/docs`):
 - **Login fails right after seeding** → make sure the API points at the same MongoDB you seeded (Docker uses the container's Mongo on host port 27018).
 # Final-year
 # Final-year
+# Final-year
