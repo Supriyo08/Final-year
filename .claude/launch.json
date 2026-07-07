@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nexuslearn",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/-Users-supriyo-Documents-final-year/58ee25fb-511c-406c-8c10-4b83042a4728/scratchpad/static-serve.mjs"
+      ],
+      "port": 5174,
+      "autoPort": false
+    }
+  ]
+}
