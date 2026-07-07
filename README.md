@@ -265,3 +265,4 @@ Base routes (all documented in Swagger at `/docs`):
 - **CORS errors in the browser** → add your frontend origin to `ALLOWED_ORIGINS` in `kollege_api/.env`.
 - **Login fails right after seeding** → make sure the API points at the same MongoDB you seeded (Docker uses the container's Mongo on host port 27018).
 # Final-year
+# Final-year
